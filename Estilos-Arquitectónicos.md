@@ -1,4 +1,4 @@
-## Definición
+## 📐 Definición 
 Un patrón arquitectónico es una solución general reutilizable para un problema que ocurre comúnmente en la arquitectura de software dentro de un contexto dado. Los patrones arquitectónicos a menudo se documentan como patrones de diseño de software.
 
 Siguiendo la arquitectura de construcción tradicional, un 'estilo arquitectónico de software' es un método específico de construcción, caracterizado por las características que lo hacen notable ”(estilo arquitectónico).
@@ -7,7 +7,7 @@ Un estilo arquitectónico define: una familia de sistemas en términos de un pat
 
 Los estilos arquitectónicos son 'paquetes' reutilizables de decisiones de diseño y restricciones que se aplican a una arquitectura para inducir las cualidades deseables elegidas.
 
-## Tipos
+## 📏 Tipos
 En realidad existen muchos estilos documentados, sin embargo aquí vamos a habalr de 3 muy comunes: basado en componentes, orientado a servicios y arquitectura de microservicios
 ### Basado en componentes
 La ingeniería de software basada en componentes (CBSE), también llamada desarrollo basado en componentes (CBD), es una rama de la ingeniería de software que enfatiza la separación de preocupaciones con respecto a la amplia funcionalidad disponible en un sistema de software dado. Es un enfoque basado en la reutilización para definir, implementar y componer componentes independientes débilmente acoplados en sistemas. Esta práctica tiene como objetivo generar un grado igualmente amplio de beneficios, tanto a corto como a largo plazo, para el software en sí y para las organizaciones que patrocinan dicho software.
@@ -33,6 +33,6 @@ SOA está relacionada con la idea de una interfaz de programación de aplicacion
 ### Arqutectura de microservicios
 Una arquitectura de microservicio, una variante del estilo estructural de la arquitectura orientada a servicios (SOA), organiza una aplicación como una colección de servicios acoplados libremente. En una arquitectura de microservicios, los servicios son detallados y los protocolos son livianos. El objetivo es que los equipos puedan dar vida a sus servicios independientemente de los demás. El acoplamiento flexible reduce todo tipo de dependencias y las complejidades que las rodean, ya que los desarrolladores de servicios no necesitan preocuparse por los usuarios del servicio, no imponen sus cambios a los usuarios del servicio. Por lo tanto, permite a las organizaciones que desarrollan software crecer rápidamente y crecer, así como utilizar los servicios estándar más fácilmente. Los requisitos de comunicación son menores. Pero mantener el desacoplamiento tiene un costo. Las interfaces deben diseñarse cuidadosamente y tratarse como una API pública. Técnicas como tener múltiples interfaces en el mismo servicio, o múltiples versiones del mismo servicio, para no romper el código de los usuarios existentes.
 
-## Fuentes de consulta:
+## 🔍 Fuentes de consulta:
 Perry, D. E.; Wolf, A. L. (1992). "Foundations for the study of software architecture". ACM SIGSOFT Software Engineering Notes. Consultado el 2021-11-04
 Garlan & Shaw (1994). "An Introduction to Software Architecture" (PDF). Consultado el 2021-11-07.
